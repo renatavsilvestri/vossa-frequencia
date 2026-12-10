@@ -1,0 +1,28 @@
+# Configuração do robô da Vossa Frequência.
+# Pode editar este arquivo direto no site do GitHub (ícone de lápis).
+# Texto vai entre aspas; números ficam sem aspas.
+
+[geral]
+# "sim": nada é gravado nem publicado sem a sua aprovação.
+# "nao": o robô segue sozinho. Só troque depois de algumas semanas sem erro.
+modo_aprovacao = "sim"
+
+# Casas que o robô acompanha. O Senado entra na etapa 5.
+casas_ativas = ["camara"]
+
+[horarios]
+# Horário de Brasília. Usados a partir da etapa 3.
+coleta_da_noite = "22:00"
+coleta_da_manha = "07:00"
+
+[avisos]
+# Usados a partir da etapa 3.
+canal = "whatsapp"
+reserva = "email"
+
+[conferencias.camara]
+# Quantos deputados em exercício são aceitos sem alerta (a Câmara tem 513 vagas).
+em_exercicio_minimo = 490
+em_exercicio_maximo = 513
+# Quantos deputados podem mudar de situação entre a coleta das 22h e a das 7h.
+maximo_de_mudancas = 15

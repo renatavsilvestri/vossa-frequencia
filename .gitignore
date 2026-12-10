@@ -1,0 +1,6 @@
+# Dados brutos das fontes: grandes demais para o repositório.
+# Na etapa 3 eles passam a ficar guardados em cada execução do GitHub Actions.
+dados/bruto/
+saida/
+__pycache__/
+*.pyc
