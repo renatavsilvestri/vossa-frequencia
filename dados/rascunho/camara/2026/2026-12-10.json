@@ -1,0 +1,6230 @@
+{
+ "casa": "camara",
+ "data": "2026-12-10",
+ "presenca_pelo_aplicativo_possivel": false,
+ "qtde_sessoes_fonte_principal": 1,
+ "sessoes": [
+  {
+   "id_evento": 85715,
+   "descricao": "EXTRAORDINÁRIA Nº 204 - 10/12/2026",
+   "tipo": "Sessão Deliberativa",
+   "inicio": "2026-12-10T17:42",
+   "fim": "2026-12-11T00:08",
+   "presentes": 506,
+   "presentes_na_conferencia": 506,
+   "link": "https://www.camara.leg.br/evento-legislativo/85715"
+  }
+ ],
+ "sessoes_da_conferencia_sem_par": [],
+ "totais": {
+  "em_exercicio": 513,
+  "presentes": 506,
+  "falta_justificada": 6,
+  "falta_sem_justificativa": 1
+ },
+ "parlamentares": [
+  {
+   "id": 204379,
+   "matricula": 10,
+   "nome": "Acácio Favacho",
+   "partido": "MDB",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220714,
+   "matricula": 37,
+   "nome": "Adail Filho",
+   "partido": "MDB",
+   "uf": "AM",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 221328,
+   "matricula": 519,
+   "nome": "Adilson Barroso",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204560,
+   "matricula": 191,
+   "nome": "Adolfo Viana",
+   "partido": "PSDB",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204528,
+   "matricula": 333,
+   "nome": "Adriana Ventura",
+   "partido": "Novo",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 121948,
+   "matricula": 416,
+   "nome": "Adriano do Baldy",
+   "partido": "PP",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74646,
+   "matricula": 221,
+   "nome": "Aécio Neves",
+   "partido": "PSDB",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160508,
+   "matricula": 182,
+   "nome": "Afonso Florence",
+   "partido": "PT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 136811,
+   "matricula": 487,
+   "nome": "Afonso Hamm",
+   "partido": "PP",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178835,
+   "matricula": 490,
+   "nome": "Afonso Motta",
+   "partido": "PDT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160527,
+   "matricula": 129,
+   "nome": "Aguinaldo Ribeiro",
+   "partido": "PP",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204495,
+   "matricula": 18,
+   "nome": "Airton Faleiro",
+   "partido": "PT",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204549,
+   "matricula": 87,
+   "nome": "AJ Albuquerque",
+   "partido": "PP",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73579,
+   "matricula": 410,
+   "nome": "Alberto Fraga",
+   "partido": "PL",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220538,
+   "matricula": 1,
+   "nome": "Albuquerque",
+   "partido": "Republicanos",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160559,
+   "matricula": 486,
+   "nome": "Alceu Moreira",
+   "partido": "MDB",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204501,
+   "matricula": 337,
+   "nome": "Alencar Santana",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178972,
+   "matricula": 331,
+   "nome": "Alex Manente",
+   "partido": "Cidadania",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220542,
+   "matricula": 61,
+   "nome": "Alexandre Guimarães",
+   "partido": "MDB",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160545,
+   "matricula": 334,
+   "nome": "Alexandre Leite",
+   "partido": "União",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220554,
+   "matricula": 494,
+   "nome": "Alexandre Lindenmeyer",
+   "partido": "PT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 221148,
+   "matricula": 529,
+   "nome": "Alfredinho",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220576,
+   "matricula": 166,
+   "nome": "Alfredo Gaspar",
+   "partido": "PL",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74057,
+   "matricula": 180,
+   "nome": "Alice Portugal",
+   "partido": "PCdoB",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178927,
+   "matricula": 441,
+   "nome": "Aliel Machado",
+   "partido": "PV",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204353,
+   "matricula": 621,
+   "nome": "Aline Gurgel",
+   "partido": "União",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178937,
+   "matricula": 286,
+   "nome": "Altineu Côrtes",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178881,
+   "matricula": 68,
+   "nome": "Aluisio Mendes",
+   "partido": "Republicanos",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220707,
+   "matricula": 71,
+   "nome": "Amanda Gentil",
+   "partido": "PP",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204356,
+   "matricula": 275,
+   "nome": "Amaro Neto",
+   "partido": "PP",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220715,
+   "matricula": 40,
+   "nome": "Amom Mandel",
+   "partido": "Republicanos",
+   "uf": "AM",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 107970,
+   "matricula": 222,
+   "nome": "Ana Paula Leão",
+   "partido": "PP",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220556,
+   "matricula": 471,
+   "nome": "Ana Paula Lima",
+   "partido": "PT",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220632,
+   "matricula": 224,
+   "nome": "Ana Pimentel",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178831,
+   "matricula": 622,
+   "nome": "André Abdon",
+   "partido": "PP",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220657,
+   "matricula": 88,
+   "nome": "André Fernandes",
+   "partido": "PL",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204423,
+   "matricula": 139,
+   "nome": "André Ferreira",
+   "partido": "PL",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 133439,
+   "matricula": 89,
+   "nome": "André Figueiredo",
+   "partido": "PDT",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178882,
+   "matricula": 72,
+   "nome": "André Fufuca",
+   "partido": "PP",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204515,
+   "matricula": 223,
+   "nome": "André Janones",
+   "partido": "Rede",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220676,
+   "matricula": 19,
+   "nome": "Andreia Siqueira",
+   "partido": "PSB",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 123756,
+   "matricula": 52,
+   "nome": "Antônia Lúcia",
+   "partido": "MDB",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220544,
+   "matricula": 62,
+   "nome": "Antonio Andrade",
+   "partido": "PSDB",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160553,
+   "matricula": 189,
+   "nome": "Antonio Brito",
+   "partido": "PSD",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220638,
+   "matricula": 335,
+   "nome": "Antonio Carlos Rodrigues",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220675,
+   "matricula": 20,
+   "nome": "Antônio Doido",
+   "partido": "MDB",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220549,
+   "matricula": 498,
+   "nome": "Any Ortiz",
+   "partido": "PP",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73433,
+   "matricula": 336,
+   "nome": "Arlindo Chinaglia",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141391,
+   "matricula": 339,
+   "nome": "Arnaldo Jardim",
+   "partido": "Cidadania",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160541,
+   "matricula": 162,
+   "nome": "Arthur Lira",
+   "partido": "PP",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160600,
+   "matricula": 192,
+   "nome": "Arthur Oliveira Maia",
+   "partido": "União",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74090,
+   "matricula": 38,
+   "nome": "Átila Lins",
+   "partido": "PSD",
+   "uf": "AM",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 123086,
+   "matricula": 109,
+   "nome": "Átila Lira",
+   "partido": "PP",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160665,
+   "matricula": 141,
+   "nome": "Augusto Coutinho",
+   "partido": "Republicanos",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160512,
+   "matricula": 290,
+   "nome": "Aureo Ribeiro",
+   "partido": "Solidariedade",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 69871,
+   "matricula": 184,
+   "nome": "Bacelar",
+   "partido": "PV",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178975,
+   "matricula": 342,
+   "nome": "Baleia Rossi",
+   "partido": "MDB",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220605,
+   "matricula": 284,
+   "nome": "Bandeira de Mello",
+   "partido": "PV",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220612,
+   "matricula": 287,
+   "nome": "Bebeto",
+   "partido": "PP",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73701,
+   "matricula": 291,
+   "nome": "Benedita da Silva",
+   "partido": "PT",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 109429,
+   "matricula": 120,
+   "nome": "Benes Leocádio",
+   "partido": "União",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204358,
+   "matricula": 433,
+   "nome": "Beto Pereira",
+   "partido": "Republicanos",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220698,
+   "matricula": 442,
+   "nome": "Beto Preto",
+   "partido": "PSD",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220683,
+   "matricula": 443,
+   "nome": "Beto Richa",
+   "partido": "PSDB",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204374,
+   "matricula": 409,
+   "nome": "Bia Kicis",
+   "partido": "PL",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204388,
+   "matricula": 489,
+   "nome": "Bibo Nunes",
+   "partido": "PL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160538,
+   "matricula": 499,
+   "nome": "Bohn Gass",
+   "partido": "PT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 210989,
+   "matricula": 226,
+   "nome": "Bruno Farias",
+   "partido": "Republicanos",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220635,
+   "matricula": 340,
+   "nome": "Bruno Ganem",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220574,
+   "matricula": 128,
+   "nome": "Cabo Gilberto Silva",
+   "partido": "PL",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220548,
+   "matricula": 436,
+   "nome": "Camila Jara",
+   "partido": "PT",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204572,
+   "matricula": 36,
+   "nome": "Capitão Alberto Neto",
+   "partido": "PL",
+   "uf": "AM",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220690,
+   "matricula": 190,
+   "nome": "Capitão Alden",
+   "partido": "PL",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178829,
+   "matricula": 346,
+   "nome": "Capitão Augusto",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 213762,
+   "matricula": 610,
+   "nome": "Carla Dickson",
+   "partido": "PL",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204361,
+   "matricula": 473,
+   "nome": "Carlos Chiodini",
+   "partido": "MDB",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178962,
+   "matricula": 492,
+   "nome": "Carlos Gomes",
+   "partido": "Republicanos",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178993,
+   "matricula": 60,
+   "nome": "Carlos Henrique Gaguim",
+   "partido": "União",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204460,
+   "matricula": 285,
+   "nome": "Carlos Jordy",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74262,
+   "matricula": 338,
+   "nome": "Carlos Sampaio",
+   "partido": "PSD",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204426,
+   "matricula": 142,
+   "nome": "Carlos Veras",
+   "partido": "PT",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141398,
+   "matricula": 398,
+   "nome": "Carlos Zarattini",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220704,
+   "matricula": 444,
+   "nome": "Carol Dartora",
+   "partido": "PT",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204369,
+   "matricula": 474,
+   "nome": "Caroline de Toni",
+   "partido": "PL",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220699,
+   "matricula": 111,
+   "nome": "Castro Neto",
+   "partido": "MDB",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 206018,
+   "matricula": 230,
+   "nome": "Célia Xakriabá",
+   "partido": "PSOL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178876,
+   "matricula": 417,
+   "nome": "Célio Silveira",
+   "partido": "MDB",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204488,
+   "matricula": 90,
+   "nome": "Célio Studart",
+   "partido": "PSD",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73441,
+   "matricula": 347,
+   "nome": "Celso Russomanno",
+   "partido": "Republicanos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204496,
+   "matricula": 23,
+   "nome": "Celso Sabino",
+   "partido": "PDT",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204504,
+   "matricula": 351,
+   "nome": "Cezinha de Madureira",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 205476,
+   "matricula": 531,
+   "nome": "Charles Fernandes",
+   "partido": "PSD",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74171,
+   "matricula": 292,
+   "nome": "Chico Alencar",
+   "partido": "PSOL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204462,
+   "matricula": 289,
+   "nome": "Chris Tonietto",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220665,
+   "matricula": 140,
+   "nome": "Clarissa Tércio",
+   "partido": "PP",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74537,
+   "matricula": 186,
+   "nome": "Claudio Cajado",
+   "partido": "PP",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141408,
+   "matricula": 70,
+   "nome": "Cleber Verde",
+   "partido": "MDB",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 88256,
+   "matricula": 143,
+   "nome": "Clodoaldo Magalhães",
+   "partido": "PV",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 98148,
+   "matricula": 472,
+   "nome": "Cobalchini",
+   "partido": "MDB",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220594,
+   "matricula": 405,
+   "nome": "Coronel Assis",
+   "partido": "PL",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204378,
+   "matricula": 45,
+   "nome": "Coronel Chrisóstomo",
+   "partido": "PL",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220595,
+   "matricula": 406,
+   "nome": "Coronel Fernanda",
+   "partido": "PL",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220666,
+   "matricula": 144,
+   "nome": "Coronel Meira",
+   "partido": "PL",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220590,
+   "matricula": 53,
+   "nome": "Coronel Ulysses",
+   "partido": "União",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178963,
+   "matricula": 493,
+   "nome": "Covatti Filho",
+   "partido": "PP",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220608,
+   "matricula": 44,
+   "nome": "Cristiane Lopes",
+   "partido": "Podemos",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204355,
+   "matricula": 276,
+   "nome": "Da Vitoria",
+   "partido": "PP",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141411,
+   "matricula": 434,
+   "nome": "Dagoberto Nogueira",
+   "partido": "PP",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220555,
+   "matricula": 505,
+   "nome": "Daiana Santos",
+   "partido": "PCdoB",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220692,
+   "matricula": 193,
+   "nome": "Dal Barreto",
+   "partido": "União",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74467,
+   "matricula": 127,
+   "nome": "Damião Feliciano",
+   "partido": "União",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220629,
+   "matricula": 232,
+   "nome": "Dandara",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220603,
+   "matricula": 293,
+   "nome": "Dani Cunha",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220571,
+   "matricula": 418,
+   "nome": "Daniel Agrobom",
+   "partido": "PSD",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74060,
+   "matricula": 188,
+   "nome": "Daniel Almeida",
+   "partido": "PCdoB",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220582,
+   "matricula": 167,
+   "nome": "Daniel Barbosa",
+   "partido": "PP",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204367,
+   "matricula": 476,
+   "nome": "Daniel Freitas",
+   "partido": "PL",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204409,
+   "matricula": 491,
+   "nome": "Daniel Trzeciak",
+   "partido": "PSDB",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204459,
+   "matricula": 296,
+   "nome": "Daniela do Waguinho",
+   "partido": "Republicanos",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220557,
+   "matricula": 475,
+   "nome": "Daniela Reinehr",
+   "partido": "PL",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 62881,
+   "matricula": 91,
+   "nome": "Danilo Forte",
+   "partido": "PP",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160552,
+   "matricula": 495,
+   "nome": "Danrlei de Deus Hinterholz",
+   "partido": "PSD",
+   "uf": "RS",
+   "situacao": "falta_justificada",
+   "justificativa": "Missão Autorizada",
+   "sessoes": {
+    "85715": "ausente"
+   }
+  },
+  {
+   "id": 204511,
+   "matricula": 356,
+   "nome": "David Soares",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220539,
+   "matricula": 2,
+   "nome": "Defensor Stélio Dener",
+   "partido": "União",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220565,
+   "matricula": 419,
+   "nome": "Delegada Adriana Accorsi",
+   "partido": "PT",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220625,
+   "matricula": 236,
+   "nome": "Delegada Ione",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "falta_justificada",
+   "justificativa": "Missão Autorizada",
+   "sessoes": {
+    "85715": "ausente"
+   }
+  },
+  {
+   "id": 220561,
+   "matricula": 174,
+   "nome": "Delegada Katarina",
+   "partido": "PSD",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220642,
+   "matricula": 343,
+   "nome": "Delegado Bruno Lima",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220673,
+   "matricula": 25,
+   "nome": "Delegado Caveira",
+   "partido": "PL",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220649,
+   "matricula": 345,
+   "nome": "Delegado da Cunha",
+   "partido": "União",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178908,
+   "matricula": 22,
+   "nome": "Delegado Éder Mauro",
+   "partido": "PL",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220583,
+   "matricula": 168,
+   "nome": "Delegado Fabio Costa",
+   "partido": "PP",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204512,
+   "matricula": 227,
+   "nome": "Delegado Marcelo Freitas",
+   "partido": "União",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220701,
+   "matricula": 445,
+   "nome": "Delegado Matheus Laiola",
+   "partido": "União",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220652,
+   "matricula": 348,
+   "nome": "Delegado Palumbo",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220654,
+   "matricula": 353,
+   "nome": "Delegado Paulo Bilynskyj",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220553,
+   "matricula": 509,
+   "nome": "Denise Pessôa",
+   "partido": "PT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220689,
+   "matricula": 73,
+   "nome": "Detinha",
+   "partido": "PL",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160588,
+   "matricula": 228,
+   "nome": "Diego Andrade",
+   "partido": "PSD",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220691,
+   "matricula": 196,
+   "nome": "Diego Coronel",
+   "partido": "Republicanos",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178929,
+   "matricula": 447,
+   "nome": "Diego Garcia",
+   "partido": "União",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73768,
+   "matricula": 452,
+   "nome": "Dilceu Sperafico",
+   "partido": "PP",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220671,
+   "matricula": 27,
+   "nome": "Dilvanda Faro",
+   "partido": "PT",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160599,
+   "matricula": 231,
+   "nome": "Dimas Fabiano",
+   "partido": "PP",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220602,
+   "matricula": 297,
+   "nome": "Dimas Gadelha",
+   "partido": "PT",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 143632,
+   "matricula": 97,
+   "nome": "Domingos Neto",
+   "partido": "PSD",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160758,
+   "matricula": 233,
+   "nome": "Domingos Sávio",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220573,
+   "matricula": 11,
+   "nome": "Dorinaldo Malafaia",
+   "partido": "PDT",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204450,
+   "matricula": 298,
+   "nome": "Doutor Luizinho",
+   "partido": "PP",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 227991,
+   "matricula": 580,
+   "nome": "Dr Flávio",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220614,
+   "matricula": 294,
+   "nome": "Dr. Daniel Soranz",
+   "partido": "PSD",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220610,
+   "matricula": 47,
+   "nome": "Dr. Fernando Máximo",
+   "partido": "PL",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220688,
+   "matricula": 112,
+   "nome": "Dr. Francisco",
+   "partido": "PT",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204518,
+   "matricula": 229,
+   "nome": "Dr. Frederico",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220570,
+   "matricula": 421,
+   "nome": "Dr. Ismael Alexandrino",
+   "partido": "PSD",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204481,
+   "matricula": 92,
+   "nome": "Dr. Jaziel",
+   "partido": "PL",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204351,
+   "matricula": 435,
+   "nome": "Dr. Luiz Ovando",
+   "partido": "PP",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220528,
+   "matricula": 277,
+   "nome": "Dr. Victor Linhalis",
+   "partido": "PSB",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204412,
+   "matricula": 420,
+   "nome": "Dr. Zacharias Calil",
+   "partido": "MDB",
+   "uf": "GO",
+   "situacao": "falta_justificada",
+   "justificativa": "Missão Autorizada",
+   "sessoes": {
+    "85715": "ausente"
+   }
+  },
+  {
+   "id": 220674,
+   "matricula": 28,
+   "nome": "Dra. Alessandra Haber",
+   "partido": "Podemos",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220686,
+   "matricula": 74,
+   "nome": "Duarte Jr.",
+   "partido": "Avante",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220540,
+   "matricula": 3,
+   "nome": "Duda Ramos",
+   "partido": "Podemos",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220623,
+   "matricula": 237,
+   "nome": "Duda Salabert",
+   "partido": "PSOL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204541,
+   "matricula": 93,
+   "nome": "Eduardo Bismarck",
+   "partido": "PV",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141421,
+   "matricula": 156,
+   "nome": "Eduardo da Fonte",
+   "partido": "PP",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220589,
+   "matricula": 54,
+   "nome": "Eduardo Velloso",
+   "partido": "Solidariedade",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74075,
+   "matricula": 21,
+   "nome": "Elcione Barbalho",
+   "partido": "MDB",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204364,
+   "matricula": 63,
+   "nome": "Eli Borges",
+   "partido": "Republicanos",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178854,
+   "matricula": 198,
+   "nome": "Elmar Nascimento",
+   "partido": "União",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 198783,
+   "matricula": 403,
+   "nome": "Emanuel Pinheiro Neto",
+   "partido": "PSD",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 161550,
+   "matricula": 234,
+   "nome": "Emidinho Madeira",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 230765,
+   "matricula": 609,
+   "nome": "Enfermeira Rejane",
+   "partido": "PCdoB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220663,
+   "matricula": 148,
+   "nome": "Eriberto Medeiros",
+   "partido": "PSB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220645,
+   "matricula": 354,
+   "nome": "Erika Hilton",
+   "partido": "PSOL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160575,
+   "matricula": 407,
+   "nome": "Erika Kokay",
+   "partido": "PT",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160640,
+   "matricula": 242,
+   "nome": "Eros Biondini",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204482,
+   "matricula": 240,
+   "nome": "Euclydes Pettersen",
+   "partido": "Republicanos",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178871,
+   "matricula": 274,
+   "nome": "Evair Vieira de Melo",
+   "partido": "Republicanos",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178905,
+   "matricula": 408,
+   "nome": "Fabio Garcia",
+   "partido": "União",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220681,
+   "matricula": 75,
+   "nome": "Fábio Macedo",
+   "partido": "Podemos",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 171623,
+   "matricula": 178,
+   "nome": "Fabio Reis",
+   "partido": "PSD",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204368,
+   "matricula": 479,
+   "nome": "Fabio Schiochet",
+   "partido": "União",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220653,
+   "matricula": 357,
+   "nome": "Fábio Teruel",
+   "partido": "MDB",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220712,
+   "matricula": 41,
+   "nome": "Fausto Jr.",
+   "partido": "União",
+   "uf": "AM",
+   "situacao": "falta_sem_justificativa",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "ausente"
+   }
+  },
+  {
+   "id": 66828,
+   "matricula": 355,
+   "nome": "Fausto Pinato",
+   "partido": "União",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220646,
+   "matricula": 358,
+   "nome": "Felipe Becari",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 72442,
+   "matricula": 145,
+   "nome": "Felipe Carreras",
+   "partido": "PSB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204398,
+   "matricula": 446,
+   "nome": "Felipe Francischini",
+   "partido": "Podemos",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160666,
+   "matricula": 195,
+   "nome": "Félix Mendonça Júnior",
+   "partido": "PDT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204407,
+   "matricula": 496,
+   "nome": "Fernanda Melchionna",
+   "partido": "PSOL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220656,
+   "matricula": 99,
+   "nome": "Fernanda Pessoa",
+   "partido": "PSD",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141431,
+   "matricula": 158,
+   "nome": "Fernando Coelho Filho",
+   "partido": "União",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204445,
+   "matricula": 119,
+   "nome": "Fernando Mineiro",
+   "partido": "PT",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 92699,
+   "matricula": 146,
+   "nome": "Fernando Monteiro",
+   "partido": "PSD",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204427,
+   "matricula": 147,
+   "nome": "Fernando Rodolfo",
+   "partido": "PRD",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204411,
+   "matricula": 450,
+   "nome": "Filipe Barros",
+   "partido": "PL",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220545,
+   "matricula": 64,
+   "nome": "Filipe Martins",
+   "partido": "PL",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160598,
+   "matricula": 422,
+   "nome": "Flávia Morais",
+   "partido": "MDB",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 191923,
+   "matricula": 110,
+   "nome": "Flávio Nogueira",
+   "partido": "PT",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220700,
+   "matricula": 113,
+   "nome": "Florentino Neto",
+   "partido": "PT",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220551,
+   "matricula": 510,
+   "nome": "Franciane Bayer",
+   "partido": "Republicanos",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204494,
+   "matricula": 244,
+   "nome": "Fred Costa",
+   "partido": "PRD",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220534,
+   "matricula": 411,
+   "nome": "Fred Linhares",
+   "partido": "Republicanos",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 224117,
+   "matricula": 539,
+   "nome": "Gabriel Mota",
+   "partido": "União",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220708,
+   "matricula": 197,
+   "nome": "Gabriel Nunes",
+   "partido": "PSD",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204473,
+   "matricula": 122,
+   "nome": "General Girão",
+   "partido": "PL",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220611,
+   "matricula": 299,
+   "nome": "General Pazuello",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178966,
+   "matricula": 523,
+   "nome": "Geovania de Sá",
+   "partido": "Republicanos",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220702,
+   "matricula": 456,
+   "nome": "Geraldo Mendes",
+   "partido": "União",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74374,
+   "matricula": 437,
+   "nome": "Geraldo Resende",
+   "partido": "União",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204394,
+   "matricula": 133,
+   "nome": "Gervásio Maia",
+   "partido": "PCdoB",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204491,
+   "matricula": 246,
+   "nome": "Gilberto Abramo",
+   "partido": "Republicanos",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74270,
+   "matricula": 360,
+   "nome": "Gilberto Nascimento",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74581,
+   "matricula": 653,
+   "nome": "Gilmar Machado",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220529,
+   "matricula": 278,
+   "nome": "Gilson Daniel",
+   "partido": "Podemos",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204365,
+   "matricula": 480,
+   "nome": "Gilson Marques",
+   "partido": "Novo",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220526,
+   "matricula": 281,
+   "nome": "Gilvan da Federal",
+   "partido": "PL",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160673,
+   "matricula": 502,
+   "nome": "Giovani Cherini",
+   "partido": "PL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 152605,
+   "matricula": 304,
+   "nome": "Glauber Braga",
+   "partido": "PSOL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204419,
+   "matricula": 426,
+   "nome": "Glaustin da Fokus",
+   "partido": "Podemos",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 107283,
+   "matricula": 451,
+   "nome": "Gleisi Hoffmann",
+   "partido": "PT",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 198197,
+   "matricula": 248,
+   "nome": "Greyce Elias",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204531,
+   "matricula": 344,
+   "nome": "Guilherme Derrite",
+   "partido": "PP",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220664,
+   "matricula": 149,
+   "nome": "Guilherme Uchoa",
+   "partido": "PSD",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220568,
+   "matricula": 423,
+   "nome": "Gustavo Gayer",
+   "partido": "PL",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204408,
+   "matricula": 181,
+   "nome": "Gustinho Ribeiro",
+   "partido": "PP",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204456,
+   "matricula": 302,
+   "nome": "Gutemberg Reis",
+   "partido": "MDB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178964,
+   "matricula": 504,
+   "nome": "Heitor Schuch",
+   "partido": "PSD",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178873,
+   "matricula": 279,
+   "nome": "Helder Salomão",
+   "partido": "PT",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220537,
+   "matricula": 4,
+   "nome": "Helena Lima",
+   "partido": "PSD",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204444,
+   "matricula": 303,
+   "nome": "Helio Lopes",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220672,
+   "matricula": 31,
+   "nome": "Henderson Pinto",
+   "partido": "União",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204539,
+   "matricula": 254,
+   "nome": "Hercílio Coelho Diniz",
+   "partido": "MDB",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178884,
+   "matricula": 582,
+   "nome": "Hildo Rocha",
+   "partido": "MDB",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141450,
+   "matricula": 306,
+   "nome": "Hugo Leal",
+   "partido": "PSD",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160674,
+   "matricula": 132,
+   "nome": "Hugo Motta",
+   "partido": "Republicanos",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220563,
+   "matricula": 175,
+   "nome": "Icaro de Valmir",
+   "partido": "Republicanos",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204533,
+   "matricula": 95,
+   "nome": "Idilvan Alencar",
+   "partido": "PSB",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204508,
+   "matricula": 255,
+   "nome": "Igor Timo",
+   "partido": "União",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74295,
+   "matricula": 644,
+   "nome": "Inácio Arruda",
+   "partido": "PCdoB",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 98615,
+   "matricula": 478,
+   "nome": "Ismael",
+   "partido": "PL",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204436,
+   "matricula": 165,
+   "nome": "Isnaldo Bulhões Jr.",
+   "partido": "MDB",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 225846,
+   "matricula": 645,
+   "nome": "Itamar Paim",
+   "partido": "PL",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220696,
+   "matricula": 199,
+   "nome": "Ivoneide Caetano",
+   "partido": "PT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220670,
+   "matricula": 151,
+   "nome": "Iza Arruda",
+   "partido": "MDB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220527,
+   "matricula": 282,
+   "nome": "Jack Rocha",
+   "partido": "PT",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220697,
+   "matricula": 117,
+   "nome": "Jadyel Alencar",
+   "partido": "Republicanos",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74848,
+   "matricula": 305,
+   "nome": "Jandira Feghali",
+   "partido": "PCdoB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220567,
+   "matricula": 424,
+   "nome": "Jeferson Rodrigues",
+   "partido": "PSDB",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74273,
+   "matricula": 349,
+   "nome": "Jefferson Campos",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141456,
+   "matricula": 361,
+   "nome": "Jilmar Tatto",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141458,
+   "matricula": 187,
+   "nome": "João Carlos Bacelar",
+   "partido": "PL",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 230957,
+   "matricula": 611,
+   "nome": "João Cury",
+   "partido": "MDB",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178970,
+   "matricula": 179,
+   "nome": "João Daniel",
+   "partido": "PT",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74550,
+   "matricula": 201,
+   "nome": "João Leão",
+   "partido": "PP",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141459,
+   "matricula": 124,
+   "nome": "João Maia",
+   "partido": "PP",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178910,
+   "matricula": 33,
+   "nome": "Joaquim Passarinho",
+   "partido": "PL",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160548,
+   "matricula": 362,
+   "nome": "Jonas Donizette",
+   "partido": "PSB",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 205550,
+   "matricula": 300,
+   "nome": "Jorge Braz",
+   "partido": "Republicanos",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 214694,
+   "matricula": 482,
+   "nome": "Jorge Goetten",
+   "partido": "Republicanos",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178857,
+   "matricula": 204,
+   "nome": "Jorge Solla",
+   "partido": "PT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141464,
+   "matricula": 101,
+   "nome": "José Airton Félix Cirilo",
+   "partido": "PT",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204472,
+   "matricula": 404,
+   "nome": "José Medeiros",
+   "partido": "PL",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204391,
+   "matricula": 428,
+   "nome": "José Nelto",
+   "partido": "União",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74079,
+   "matricula": 26,
+   "nome": "José Priante",
+   "partido": "MDB",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74554,
+   "matricula": 203,
+   "nome": "José Rocha",
+   "partido": "União",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 209189,
+   "matricula": 202,
+   "nome": "Joseildo Ramos",
+   "partido": "PT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220578,
+   "matricula": 12,
+   "nome": "Josenildo",
+   "partido": "PDT",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204563,
+   "matricula": 78,
+   "nome": "Josimar Maranhãozinho",
+   "partido": "PL",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 215043,
+   "matricula": 76,
+   "nome": "Josivaldo JP",
+   "partido": "União",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204474,
+   "matricula": 401,
+   "nome": "Juarez Costa",
+   "partido": "Republicanos",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220559,
+   "matricula": 483,
+   "nome": "Julia Zanatta",
+   "partido": "PL",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220640,
+   "matricula": 363,
+   "nome": "Juliana Cardoso",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 66385,
+   "matricula": 118,
+   "nome": "Julio Arcoverde",
+   "partido": "PP",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204372,
+   "matricula": 412,
+   "nome": "Julio Cesar Ribeiro",
+   "partido": "Republicanos",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74317,
+   "matricula": 114,
+   "nome": "Júlio Cesar",
+   "partido": "PSD",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74253,
+   "matricula": 301,
+   "nome": "Julio Lopes",
+   "partido": "PP",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204457,
+   "matricula": 308,
+   "nome": "Juninho do Pneu",
+   "partido": "PSDB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204520,
+   "matricula": 225,
+   "nome": "Junio Amaral",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204497,
+   "matricula": 29,
+   "nome": "Júnior Ferrari",
+   "partido": "PSD",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204574,
+   "matricula": 80,
+   "nome": "Junior Lourenço",
+   "partido": "MDB",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204550,
+   "matricula": 100,
+   "nome": "Júnior Mano",
+   "partido": "PSB",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178886,
+   "matricula": 79,
+   "nome": "Juscelino Filho",
+   "partido": "PSDB",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220677,
+   "matricula": 32,
+   "nome": "Keniston Braga",
+   "partido": "MDB",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 162067,
+   "matricula": 364,
+   "nome": "Kiko Celeguim",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204536,
+   "matricula": 366,
+   "nome": "Kim Kataguiri",
+   "partido": "Missão",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 98057,
+   "matricula": 256,
+   "nome": "Lafayette de Andrada",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74856,
+   "matricula": 307,
+   "nome": "Laura Carneiro",
+   "partido": "PSD",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178832,
+   "matricula": 453,
+   "nome": "Leandre",
+   "partido": "PSD",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220566,
+   "matricula": 427,
+   "nome": "Lêda Borges",
+   "partido": "Republicanos",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 80815,
+   "matricula": 205,
+   "nome": "Leo Prates",
+   "partido": "Republicanos",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74156,
+   "matricula": 253,
+   "nome": "Leonardo Monteiro",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 92102,
+   "matricula": 200,
+   "nome": "Leur Lomanto Júnior",
+   "partido": "União",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 139285,
+   "matricula": 185,
+   "nome": "Lídice da Mata",
+   "partido": "PSB",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74585,
+   "matricula": 243,
+   "nome": "Lincoln Portela",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74858,
+   "matricula": 309,
+   "nome": "Lindbergh Farias",
+   "partido": "PT",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220662,
+   "matricula": 152,
+   "nome": "Lucas Ramos",
+   "partido": "PSB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204404,
+   "matricula": 501,
+   "nome": "Lucas Redecker",
+   "partido": "PSD",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220581,
+   "matricula": 172,
+   "nome": "Luciano Amaral",
+   "partido": "PSD",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74478,
+   "matricula": 150,
+   "nome": "Luciano Bivar",
+   "partido": "MDB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178931,
+   "matricula": 457,
+   "nome": "Luciano Ducci",
+   "partido": "PSB",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220616,
+   "matricula": 310,
+   "nome": "Luciano Vieira",
+   "partido": "PSDB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178954,
+   "matricula": 46,
+   "nome": "Lucio Mosquini",
+   "partido": "PL",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160510,
+   "matricula": 251,
+   "nome": "Luis Tibé",
+   "partido": "Avante",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204410,
+   "matricula": 454,
+   "nome": "Luisa Canziani",
+   "partido": "União",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141485,
+   "matricula": 500,
+   "nome": "Luiz Carlos Busato",
+   "partido": "União",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73778,
+   "matricula": 549,
+   "nome": "Luiz Carlos Hauly",
+   "partido": "Podemos",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204485,
+   "matricula": 367,
+   "nome": "Luiz Carlos Motta",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74041,
+   "matricula": 130,
+   "nome": "Luiz Couto",
+   "partido": "PT",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141487,
+   "matricula": 238,
+   "nome": "Luiz Fernando Faria",
+   "partido": "União",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220658,
+   "matricula": 104,
+   "nome": "Luiz Gastão",
+   "partido": "PSD",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204455,
+   "matricula": 311,
+   "nome": "Luiz Lima",
+   "partido": "Novo",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 162332,
+   "matricula": 459,
+   "nome": "Luiz Nishimori",
+   "partido": "PSD",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204526,
+   "matricula": 368,
+   "nome": "Luiz Philippe de Orleans e Bragança",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74784,
+   "matricula": 371,
+   "nome": "Luiza Erundina",
+   "partido": "PSOL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178866,
+   "matricula": 98,
+   "nome": "Luizianne Lins",
+   "partido": "Rede",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220669,
+   "matricula": 153,
+   "nome": "Lula da Fonte",
+   "partido": "PP",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 166402,
+   "matricula": 431,
+   "nome": "Magda Mofatto",
+   "partido": "PL",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220648,
+   "matricula": 372,
+   "nome": "Marangoni",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 156190,
+   "matricula": 503,
+   "nome": "Marcel van Hattem",
+   "partido": "Novo",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 179000,
+   "matricula": 235,
+   "nome": "Marcelo Álvaro Antônio",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220599,
+   "matricula": 312,
+   "nome": "Marcelo Crivella",
+   "partido": "Republicanos",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 133810,
+   "matricula": 506,
+   "nome": "Marcelo Moraes",
+   "partido": "PL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204558,
+   "matricula": 641,
+   "nome": "Marcelo Nilo",
+   "partido": "Republicanos",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160161,
+   "matricula": 313,
+   "nome": "Marcelo Queiroz",
+   "partido": "PSDB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178983,
+   "matricula": 370,
+   "nome": "Marcio Alvino",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 179001,
+   "matricula": 515,
+   "nome": "Márcio Biolchi",
+   "partido": "MDB",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220687,
+   "matricula": 77,
+   "nome": "Márcio Honaiser",
+   "partido": "Solidariedade",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 81055,
+   "matricula": 82,
+   "nome": "Márcio Jerry",
+   "partido": "PCdoB",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 150418,
+   "matricula": 212,
+   "nome": "Márcio Marinho",
+   "partido": "Republicanos",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160535,
+   "matricula": 507,
+   "nome": "Marcon",
+   "partido": "PT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204431,
+   "matricula": 115,
+   "nome": "Marcos Aurélio Sampaio",
+   "partido": "MDB",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204506,
+   "matricula": 373,
+   "nome": "Marcos Pereira",
+   "partido": "Republicanos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220547,
+   "matricula": 439,
+   "nome": "Marcos Pollon",
+   "partido": "PL",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178943,
+   "matricula": 315,
+   "nome": "Marcos Soares",
+   "partido": "PSDB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220604,
+   "matricula": 316,
+   "nome": "Marcos Tavares",
+   "partido": "PDT",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220668,
+   "matricula": 157,
+   "nome": "Maria Arraes",
+   "partido": "PSB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74398,
+   "matricula": 508,
+   "nome": "Maria do Rosário",
+   "partido": "PT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204540,
+   "matricula": 374,
+   "nome": "Maria Rosas",
+   "partido": "Republicanos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220637,
+   "matricula": 381,
+   "nome": "Marina Silva",
+   "partido": "Rede",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220655,
+   "matricula": 383,
+   "nome": "Mario Frias",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74158,
+   "matricula": 239,
+   "nome": "Mário Heringer",
+   "partido": "PDT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178858,
+   "matricula": 208,
+   "nome": "Mário Negromonte Jr.",
+   "partido": "PSB",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204566,
+   "matricula": 83,
+   "nome": "Marreca Filho",
+   "partido": "Podemos",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220572,
+   "matricula": 429,
+   "nome": "Marussa Boldrin",
+   "partido": "Republicanos",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178843,
+   "matricula": 169,
+   "nome": "Marx Beltrão",
+   "partido": "União",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220661,
+   "matricula": 107,
+   "nome": "Matheus Noronha",
+   "partido": "PL",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220609,
+   "matricula": 49,
+   "nome": "Maurício Carvalho",
+   "partido": "União",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220628,
+   "matricula": 241,
+   "nome": "Mauricio do Vôlei",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220550,
+   "matricula": 511,
+   "nome": "Mauricio Marcon",
+   "partido": "PL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220647,
+   "matricula": 384,
+   "nome": "Mauricio Neves",
+   "partido": "PP",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204486,
+   "matricula": 102,
+   "nome": "Mauro Benevides Filho",
+   "partido": "União",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220607,
+   "matricula": 318,
+   "nome": "Max Lemos",
+   "partido": "União",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220591,
+   "matricula": 56,
+   "nome": "Meire Serafim",
+   "partido": "União",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74428,
+   "matricula": 159,
+   "nome": "Mendonça Filho",
+   "partido": "PL",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 188097,
+   "matricula": 518,
+   "nome": "Merlong Solano",
+   "partido": "PT",
+   "uf": "PI",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220585,
+   "matricula": 131,
+   "nome": "Mersinho Lucena",
+   "partido": "PSD",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220530,
+   "matricula": 283,
+   "nome": "Messias Donato",
+   "partido": "União",
+   "uf": "ES",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 171786,
+   "matricula": 250,
+   "nome": "Miguel Ângelo",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178985,
+   "matricula": 378,
+   "nome": "Miguel Lombardi",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 154178,
+   "matricula": 375,
+   "nome": "Milton Vieira",
+   "partido": "Republicanos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178895,
+   "matricula": 245,
+   "nome": "Misael Varella",
+   "partido": "PSD",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160561,
+   "matricula": 614,
+   "nome": "Missionário José Olimpio",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 238160,
+   "matricula": 654,
+   "nome": "Moaceny Félix",
+   "partido": "MDB",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178997,
+   "matricula": 106,
+   "nome": "Moses Rodrigues",
+   "partido": "União",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220617,
+   "matricula": 319,
+   "nome": "Murillo Gouvea",
+   "partido": "PSDB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220584,
+   "matricula": 134,
+   "nome": "Murilo Galdino",
+   "partido": "Republicanos",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204453,
+   "matricula": 126,
+   "nome": "Natália Bonavides",
+   "partido": "PT",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204449,
+   "matricula": 583,
+   "nome": "Nelson Barbudo",
+   "partido": "Podemos",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220622,
+   "matricula": 252,
+   "nome": "Nely Aquino",
+   "partido": "Podemos",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220703,
+   "matricula": 209,
+   "nome": "Neto Carletto",
+   "partido": "Avante",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178896,
+   "matricula": 247,
+   "nome": "Newton Cardoso Jr",
+   "partido": "MDB",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204479,
+   "matricula": 6,
+   "nome": "Nicoletti",
+   "partido": "PL",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 209787,
+   "matricula": 257,
+   "nome": "Nikolas Ferreira",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178986,
+   "matricula": 382,
+   "nome": "Nilto Tatto",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204498,
+   "matricula": 30,
+   "nome": "Olival Marques",
+   "partido": "Podemos",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178987,
+   "matricula": 520,
+   "nome": "Orlando Silva",
+   "partido": "PCdoB",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73692,
+   "matricula": 497,
+   "nome": "Osmar Terra",
+   "partido": "PL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204441,
+   "matricula": 317,
+   "nome": "Otoni de Paula",
+   "partido": "PSD",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220706,
+   "matricula": 458,
+   "nome": "Padovani",
+   "partido": "PP",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160556,
+   "matricula": 259,
+   "nome": "Padre João",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 180214,
+   "matricula": 7,
+   "nome": "Pastor Diniz",
+   "partido": "União",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160642,
+   "matricula": 155,
+   "nome": "Pastor Eurico",
+   "partido": "PSDB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204570,
+   "matricula": 84,
+   "nome": "Pastor Gil",
+   "partido": "PL",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220615,
+   "matricula": 320,
+   "nome": "Pastor Henrique Vieira",
+   "partido": "PSOL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204553,
+   "matricula": 207,
+   "nome": "Pastor Sargento Isidório",
+   "partido": "Avante",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74160,
+   "matricula": 249,
+   "nome": "Patrus Ananias",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 171617,
+   "matricula": 170,
+   "nome": "Paulão",
+   "partido": "PT",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141518,
+   "matricula": 562,
+   "nome": "Paulinho da Força",
+   "partido": "Solidariedade",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141516,
+   "matricula": 263,
+   "nome": "Paulo Abi-Ackel",
+   "partido": "PSDB",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220650,
+   "matricula": 385,
+   "nome": "Paulo Alexandre Barbosa",
+   "partido": "PSD",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178860,
+   "matricula": 215,
+   "nome": "Paulo Azi",
+   "partido": "União",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160517,
+   "matricula": 280,
+   "nome": "Paulo Folletto",
+   "partido": "PSB",
+   "uf": "ES",
+   "situacao": "falta_justificada",
+   "justificativa": "Licença para Tratamento de Saúde",
+   "sessoes": {
+    "85715": "ausente"
+   }
+  },
+  {
+   "id": 160558,
+   "matricula": 380,
+   "nome": "Paulo Freire Costa",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204492,
+   "matricula": 260,
+   "nome": "Paulo Guedes",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 233592,
+   "matricula": 623,
+   "nome": "Paulo Lemos",
+   "partido": "PT",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220685,
+   "matricula": 460,
+   "nome": "Paulo Litro",
+   "partido": "União",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74574,
+   "matricula": 210,
+   "nome": "Paulo Magalhães",
+   "partido": "PSD",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74400,
+   "matricula": 513,
+   "nome": "Paulo Pimenta",
+   "partido": "PT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141488,
+   "matricula": 376,
+   "nome": "Paulo Teixeira",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220630,
+   "matricula": 258,
+   "nome": "Pedro Aihara",
+   "partido": "PP",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220667,
+   "matricula": 161,
+   "nome": "Pedro Campos",
+   "partido": "PSB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 122974,
+   "matricula": 85,
+   "nome": "Pedro Lucas Fernandes",
+   "partido": "União",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204395,
+   "matricula": 461,
+   "nome": "Pedro Lupion",
+   "partido": "Republicanos",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 122158,
+   "matricula": 314,
+   "nome": "Pedro Paulo",
+   "partido": "PSD",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160604,
+   "matricula": 481,
+   "nome": "Pedro Uczai",
+   "partido": "PT",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204406,
+   "matricula": 514,
+   "nome": "Pedro Westphalen",
+   "partido": "PP",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 161440,
+   "matricula": 484,
+   "nome": "Pezenti",
+   "partido": "MDB",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204524,
+   "matricula": 261,
+   "nome": "Pinheirinho",
+   "partido": "PP",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73486,
+   "matricula": 516,
+   "nome": "Pompeo de Mattos",
+   "partido": "PDT",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160601,
+   "matricula": 379,
+   "nome": "Pr. Marco Feliciano",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 226075,
+   "matricula": 550,
+   "nome": "Priscila Costa",
+   "partido": "PL",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220533,
+   "matricula": 414,
+   "nome": "Prof. Reginaldo Veras",
+   "partido": "PV",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204390,
+   "matricula": 432,
+   "nome": "Professor Alcides",
+   "partido": "PSDB",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 221338,
+   "matricula": 521,
+   "nome": "Professora Luciene Cavalcante",
+   "partido": "PSOL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160641,
+   "matricula": 624,
+   "nome": "Professora Marcivania",
+   "partido": "PCdoB",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220586,
+   "matricula": 173,
+   "nome": "Rafael Brito",
+   "partido": "MDB",
+   "uf": "AL",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 233594,
+   "matricula": 619,
+   "nome": "Rafael Fera",
+   "partido": "Podemos",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220532,
+   "matricula": 415,
+   "nome": "Rafael Prudente",
+   "partido": "MDB",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220626,
+   "matricula": 264,
+   "nome": "Rafael Simoes",
+   "partido": "União",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204567,
+   "matricula": 211,
+   "nome": "Raimundo Costa",
+   "partido": "PSD",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74084,
+   "matricula": 34,
+   "nome": "Raimundo Santos",
+   "partido": "PSD",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74161,
+   "matricula": 272,
+   "nome": "Reginaldo Lopes",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220606,
+   "matricula": 321,
+   "nome": "Reimont",
+   "partido": "PT",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178989,
+   "matricula": 330,
+   "nome": "Renata Abreu",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 153423,
+   "matricula": 35,
+   "nome": "Renilce Nicodemos",
+   "partido": "MDB",
+   "uf": "PA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73801,
+   "matricula": 154,
+   "nome": "Renildo Calheiros",
+   "partido": "PCdoB",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 175765,
+   "matricula": 604,
+   "nome": "Ribamar Silva",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 221329,
+   "matricula": 524,
+   "nome": "Ricardo Abrão",
+   "partido": "PSDB",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220543,
+   "matricula": 67,
+   "nome": "Ricardo Ayres",
+   "partido": "Republicanos",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73788,
+   "matricula": 462,
+   "nome": "Ricardo Barros",
+   "partido": "PP",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204362,
+   "matricula": 485,
+   "nome": "Ricardo Guidi",
+   "partido": "PL",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220694,
+   "matricula": 214,
+   "nome": "Ricardo Maia",
+   "partido": "MDB",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220633,
+   "matricula": 386,
+   "nome": "Ricardo Salles",
+   "partido": "Novo",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204489,
+   "matricula": 105,
+   "nome": "Robério Monteiro",
+   "partido": "PSB",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220693,
+   "matricula": 216,
+   "nome": "Roberta Roma",
+   "partido": "PL",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220588,
+   "matricula": 57,
+   "nome": "Roberto Duarte",
+   "partido": "Republicanos",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220613,
+   "matricula": 322,
+   "nome": "Roberto Monteiro Pai",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220624,
+   "matricula": 123,
+   "nome": "Robinson Faria",
+   "partido": "PP",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220546,
+   "matricula": 440,
+   "nome": "Rodolfo Nogueira",
+   "partido": "PL",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 230767,
+   "matricula": 607,
+   "nome": "Rodrigo da Zaeli",
+   "partido": "PL",
+   "uf": "MT",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141531,
+   "matricula": 268,
+   "nome": "Rodrigo de Castro",
+   "partido": "União",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220641,
+   "matricula": 389,
+   "nome": "Rodrigo Gambale",
+   "partido": "Podemos",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141533,
+   "matricula": 618,
+   "nome": "Rodrigo Rollemberg",
+   "partido": "PSB",
+   "uf": "DF",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 165470,
+   "matricula": 176,
+   "nome": "Rodrigo Valadares",
+   "partido": "PL",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220695,
+   "matricula": 220,
+   "nome": "Rogéria Santos",
+   "partido": "Republicanos",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204480,
+   "matricula": 262,
+   "nome": "Rogério Correia",
+   "partido": "PT",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160629,
+   "matricula": 135,
+   "nome": "Romero Rodrigues",
+   "partido": "Podemos",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204525,
+   "matricula": 388,
+   "nome": "Rosana Valle",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178945,
+   "matricula": 325,
+   "nome": "Rosangela Gomes",
+   "partido": "Republicanos",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220644,
+   "matricula": 394,
+   "nome": "Rosangela Moro",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220620,
+   "matricula": 265,
+   "nome": "Rosângela Reis",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74371,
+   "matricula": 425,
+   "nome": "Rubens Otoni",
+   "partido": "PT",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178887,
+   "matricula": 81,
+   "nome": "Rubens Pereira Júnior",
+   "partido": "PT",
+   "uf": "MA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73604,
+   "matricula": 390,
+   "nome": "Rui Falcão",
+   "partido": "PT",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160635,
+   "matricula": 137,
+   "nome": "Ruy Carneiro",
+   "partido": "Podemos",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204535,
+   "matricula": 391,
+   "nome": "Sâmia Bomfim",
+   "partido": "PSOL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220631,
+   "matricula": 273,
+   "nome": "Samuel Viana",
+   "partido": "União",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204416,
+   "matricula": 517,
+   "nome": "Sanderson",
+   "partido": "PL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160621,
+   "matricula": 465,
+   "nome": "Sandro Alex",
+   "partido": "PSD",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204387,
+   "matricula": 464,
+   "nome": "Sargento Fahur",
+   "partido": "PL",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220621,
+   "matricula": 125,
+   "nome": "Sargento Gonçalves",
+   "partido": "PL",
+   "uf": "RN",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220618,
+   "matricula": 324,
+   "nome": "Sargento Portugal",
+   "partido": "Podemos",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220713,
+   "matricula": 42,
+   "nome": "Saullo Vianna",
+   "partido": "MDB",
+   "uf": "AM",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 226837,
+   "matricula": 559,
+   "nome": "Saulo Pedroso",
+   "partido": "PSD",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 73808,
+   "matricula": 213,
+   "nome": "Sérgio Brito",
+   "partido": "PSD",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178933,
+   "matricula": 467,
+   "nome": "Sergio Souza",
+   "partido": "MDB",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204557,
+   "matricula": 43,
+   "nome": "Sidney Leite",
+   "partido": "PSD",
+   "uf": "AM",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74356,
+   "matricula": 39,
+   "nome": "Silas Câmara",
+   "partido": "Republicanos",
+   "uf": "AM",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204360,
+   "matricula": 50,
+   "nome": "Silvia Cristina",
+   "partido": "PP",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204425,
+   "matricula": 160,
+   "nome": "Silvio Costa Filho",
+   "partido": "Republicanos",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220569,
+   "matricula": 430,
+   "nome": "Silvye Alves",
+   "partido": "União",
+   "uf": "GO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220651,
+   "matricula": 395,
+   "nome": "Simone Marquetto",
+   "partido": "PP",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 104552,
+   "matricula": 58,
+   "nome": "Socorro Neri",
+   "partido": "PP",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220643,
+   "matricula": 396,
+   "nome": "Sônia Guajajara",
+   "partido": "PSOL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178946,
+   "matricula": 328,
+   "nome": "Soraya Santos",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178947,
+   "matricula": 329,
+   "nome": "Sóstenes Cavalcante",
+   "partido": "PL",
+   "uf": "RJ",
+   "situacao": "falta_justificada",
+   "justificativa": "Missão Autorizada",
+   "sessoes": {
+    "85715": "ausente"
+   }
+  },
+  {
+   "id": 92776,
+   "matricula": 267,
+   "nome": "Stefano Aguiar",
+   "partido": "PSD",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204534,
+   "matricula": 393,
+   "nome": "Tabata Amaral",
+   "partido": "PSB",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220682,
+   "matricula": 463,
+   "nome": "Tadeu Veneri",
+   "partido": "PT",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204464,
+   "matricula": 323,
+   "nome": "Talíria Petrone",
+   "partido": "PSOL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220598,
+   "matricula": 326,
+   "nome": "Tarcísio Motta",
+   "partido": "PSOL",
+   "uf": "RJ",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220560,
+   "matricula": 177,
+   "nome": "Thiago de Joaldo",
+   "partido": "Republicanos",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220597,
+   "matricula": 51,
+   "nome": "Thiago Flores",
+   "partido": "União",
+   "uf": "RO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 143084,
+   "matricula": 620,
+   "nome": "Tiago Dimas",
+   "partido": "Podemos",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220684,
+   "matricula": 469,
+   "nome": "Tião Medeiros",
+   "partido": "PP",
+   "uf": "PR",
+   "situacao": "falta_justificada",
+   "justificativa": "Missão Autorizada",
+   "sessoes": {
+    "85715": "ausente"
+   }
+  },
+  {
+   "id": 160976,
+   "matricula": 392,
+   "nome": "Tiririca",
+   "partido": "PSD",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178934,
+   "matricula": 470,
+   "nome": "Toninho Wandscheer",
+   "partido": "PP",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 157130,
+   "matricula": 163,
+   "nome": "Túlio Gadêlha",
+   "partido": "PSD",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160610,
+   "matricula": 218,
+   "nome": "Valmir Assunção",
+   "partido": "PT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74376,
+   "matricula": 438,
+   "nome": "Vander Loubet",
+   "partido": "PT",
+   "uf": "MS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204396,
+   "matricula": 455,
+   "nome": "Vermelho",
+   "partido": "PL",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 137070,
+   "matricula": 66,
+   "nome": "Vicentinho Júnior",
+   "partido": "PSDB",
+   "uf": "TO",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 141555,
+   "matricula": 397,
+   "nome": "Vinicius Carvalho",
+   "partido": "PL",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160591,
+   "matricula": 16,
+   "nome": "Vinicius Gurgel",
+   "partido": "PL",
+   "uf": "AP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 178992,
+   "matricula": 399,
+   "nome": "Vitor Lippi",
+   "partido": "PSD",
+   "uf": "SP",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 91228,
+   "matricula": 164,
+   "nome": "Waldemar Oliveira",
+   "partido": "Avante",
+   "uf": "PE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160569,
+   "matricula": 219,
+   "nome": "Waldenor Pereira",
+   "partido": "PT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160518,
+   "matricula": 270,
+   "nome": "Weliton Prado",
+   "partido": "PSD",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74043,
+   "matricula": 136,
+   "nome": "Wellington Roberto",
+   "partido": "PSD",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 224333,
+   "matricula": 540,
+   "nome": "Welter",
+   "partido": "PT",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 74044,
+   "matricula": 138,
+   "nome": "Wilson Santiago",
+   "partido": "Republicanos",
+   "uf": "PB",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220564,
+   "matricula": 183,
+   "nome": "Yandra Moura",
+   "partido": "União",
+   "uf": "SE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220660,
+   "matricula": 108,
+   "nome": "Yury Bruno",
+   "partido": "MDB",
+   "uf": "CE",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 230768,
+   "matricula": 605,
+   "nome": "Zé Adriano",
+   "partido": "PP",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220536,
+   "matricula": 8,
+   "nome": "Zé Haroldo Cathedral",
+   "partido": "União",
+   "uf": "RR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204559,
+   "matricula": 217,
+   "nome": "Zé Neto",
+   "partido": "PT",
+   "uf": "BA",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160632,
+   "matricula": 271,
+   "nome": "Zé Silva",
+   "partido": "União",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220558,
+   "matricula": 488,
+   "nome": "Zé Trovão",
+   "partido": "PL",
+   "uf": "SC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 204517,
+   "matricula": 266,
+   "nome": "Zé Vitor",
+   "partido": "PL",
+   "uf": "MG",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 160592,
+   "matricula": 468,
+   "nome": "Zeca Dirceu",
+   "partido": "PT",
+   "uf": "PR",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220592,
+   "matricula": 59,
+   "nome": "Zezinho Barbary",
+   "partido": "PP",
+   "uf": "AC",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  },
+  {
+   "id": 220552,
+   "matricula": 512,
+   "nome": "Zucco",
+   "partido": "PL",
+   "uf": "RS",
+   "situacao": "presente",
+   "justificativa": null,
+   "sessoes": {
+    "85715": "presente"
+   }
+  }
+ ],
+ "fontes": {
+  "presenca": "https://www.camara.leg.br/SitCamaraWS/sessoesreunioes.asmx/ListarPresencasDia?data=10/12/2026&numLegislatura=&numMatriculaParlamentar=&siglaPartido=&siglaUF=",
+  "sessoes": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-12-10&dataFim=2026-12-10&itens=100"
+ },
+ "coletado_em": "2026-12-11T08:31:34-03:00",
+ "conferencias": [
+  {
+   "nome": "Situações conhecidas",
+   "ok": true,
+   "detalhe": "Todos estão como presente, falta justificada ou falta sem justificativa."
+  },
+  {
+   "nome": "Presentes + ausentes = em exercício",
+   "ok": true,
+   "detalhe": "506 + 7 = 513."
+  },
+  {
+   "nome": "Ninguém aparece duas vezes",
+   "ok": true,
+   "detalhe": "Nenhum nome repetido."
+  },
+  {
+   "nome": "Partidos com nome completo",
+   "ok": true,
+   "detalhe": "Todos com partido e UF completos."
+  },
+  {
+   "nome": "Sessões com tipo e horário",
+   "ok": true,
+   "detalhe": "1 sessão(ões) deliberativa(s), todas com tipo e horário."
+  },
+  {
+   "nome": "As duas fontes da Câmara concordam",
+   "ok": true,
+   "detalhe": "Mesmos presentes, nome a nome (506 = 506)."
+  },
+  {
+   "nome": "Presença do dia coerente com as sessões",
+   "ok": true,
+   "detalhe": "Quem está como presente foi a pelo menos uma sessão."
+  }
+ ],
+ "mudancas_desde_coleta_anterior": [],
+ "aprovacao": {
+  "necessaria": true,
+  "aprovado": false
+ }
+}
