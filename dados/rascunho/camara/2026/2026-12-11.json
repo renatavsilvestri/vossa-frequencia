@@ -6184,7 +6184,7 @@
   "presenca": "https://www.camara.leg.br/SitCamaraWS/sessoesreunioes.asmx/ListarPresencasDia?data=11/12/2026&numLegislatura=&numMatriculaParlamentar=&siglaPartido=&siglaUF=",
   "sessoes": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-12-11&dataFim=2026-12-11&itens=100"
  },
- "coletado_em": "2026-12-11T23:44:55-03:00",
+ "coletado_em": "2026-12-12T08:00:32-03:00",
  "conferencias": [
   {
    "nome": "Situações conhecidas",
@@ -6220,6 +6220,11 @@
    "nome": "Presença do dia coerente com as sessões",
    "ok": true,
    "detalhe": "Quem está como presente foi a pelo menos uma sessão."
+  },
+  {
+   "nome": "Comparação com a coleta anterior",
+   "ok": true,
+   "detalhe": "Nada mudou desde a coleta anterior."
   }
  ],
  "mudancas_desde_coleta_anterior": [],
